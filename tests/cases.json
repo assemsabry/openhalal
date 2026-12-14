@@ -1897,6 +1897,21 @@
   "expect": "no_forbidden"
  },
  {
+  "name": "AR real product 8684207810222: لا يوجد دهن الخنزير",
+  "ingredients": "لا يوجد دهن الخنزير أو إضافات في أي من منتجاتنا",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "AR word between the verb and على",
+  "ingredients": "لا تحتوي منتجاتنا على دهن الخنزير",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "AR لا يوجد does not hide a pork ingredient after a separate wa",
+  "ingredients": "لا يوجد دهن الخنزير و جيلاتين خنزير",
+  "expect": "haram"
+ },
+ {
   "name": "AR beer",
   "ingredients": "بيرة، ماء",
   "expect": "haram"
