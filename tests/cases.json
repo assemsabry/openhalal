@@ -1912,6 +1912,41 @@
   "expect": "haram"
  },
  {
+  "name": "AR exceptive after the negation is not a negation: nothing but pork",
+  "ingredients": "لا يحتوي إلا على لحم خنزير",
+  "expect": "haram"
+ },
+ {
+  "name": "AR only-pork claim: لا يحتوي فقط على لحم خنزير",
+  "ingredients": "لا يحتوي فقط على لحم خنزير",
+  "expect": "haram"
+ },
+ {
+  "name": "AR a subject that names pork is not a negation",
+  "ingredients": "لا يحتوي لحم الخنزير على غلوتين",
+  "expect": "haram"
+ },
+ {
+  "name": "AR a subject that names beer is not a negation",
+  "ingredients": "لا تحتوي البيرة على غلوتين",
+  "expect": "haram"
+ },
+ {
+  "name": "AR لا يوجد with سوى keeps the pork",
+  "ingredients": "لا يوجد سوى الخنزير",
+  "expect": "haram"
+ },
+ {
+  "name": "AR a second يحتوي ends the negation",
+  "ingredients": "لا يحتوي سكر ويحتوي على نبيذ",
+  "expect": "haram"
+ },
+ {
+  "name": "AR لا يوجد بديل للكحول: an alternative to alcohol still mentions alcohol",
+  "ingredients": "لا يوجد بديل للكحول",
+  "expect": "doubtful"
+ },
+ {
   "name": "AR beer",
   "ingredients": "بيرة، ماء",
   "expect": "haram"
