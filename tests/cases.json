@@ -1947,6 +1947,76 @@
   "expect": "doubtful"
  },
  {
+  "name": "AR exceptive inside the claim: pork except in the filling",
+  "ingredients": "لا يحتوي على الخنزير إلا في الحشوة",
+  "expect": "haram"
+ },
+ {
+  "name": "AR exceptive inside the claim: wine except in the sauce",
+  "ingredients": "بدون نبيذ إلا في الصلصة",
+  "expect": "haram"
+ },
+ {
+  "name": "AR exceptive inside the claim: alcohol except in the flavouring",
+  "ingredients": "خالٍ من الكحول إلا في النكهة",
+  "expect": "doubtful"
+ },
+ {
+  "name": "AR ولا سيما is not a negation",
+  "ingredients": "ولا سيما الخنزير في الصلصة",
+  "expect": "haram"
+ },
+ {
+  "name": "AR ألا as the first object word is not a negation",
+  "ingredients": "لا توجد ألا الخنزير",
+  "expect": "haram"
+ },
+ {
+  "name": "AR Persian yeh spelling of سوى",
+  "ingredients": "لا توجد سوی الخنزير",
+  "expect": "haram"
+ },
+ {
+  "name": "AR Persian yeh spelling of غير",
+  "ingredients": "لا توجد غیر الخنزير",
+  "expect": "haram"
+ },
+ {
+  "name": "AR بإستثناء with hamza under the alif",
+  "ingredients": "لا يوجد بإستثناء الكحول",
+  "expect": "doubtful"
+ },
+ {
+  "name": "AR بخلاف as the first object word",
+  "ingredients": "لا يوجد بخلاف الخنزير",
+  "expect": "haram"
+ },
+ {
+  "name": "AR خلا as the first object word",
+  "ingredients": "لا توجد خلا الخنزير",
+  "expect": "haram"
+ },
+ {
+  "name": "AR مثل as the first object word",
+  "ingredients": "لا يوجد مثل الخنزير",
+  "expect": "haram"
+ },
+ {
+  "name": "AR بدائل as the first object word",
+  "ingredients": "لا يوجد بدائل كحول",
+  "expect": "doubtful"
+ },
+ {
+  "name": "AR hedge عادة as the first object word",
+  "ingredients": "لا يوجد عادةً كحول",
+  "expect": "doubtful"
+ },
+ {
+  "name": "AR a percentage after the exceptive keeps the alcohol",
+  "ingredients": "لا يوجد كحول إلا 0.5%",
+  "expect": "doubtful"
+ },
+ {
   "name": "AR beer",
   "ingredients": "بيرة، ماء",
   "expect": "haram"
